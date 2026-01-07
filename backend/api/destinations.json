@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Lisbon",
+    "country": "Portugal",
+    "tags": ["culture", "city", "relax"],
+    "average_cost": 1500,
+    "best_season": "spring",
+    "description": "Historic city, great food, coastal views.",
+    "image_url": ""
+  },
+  {
+    "id": 2,
+    "name": "Reykjavik",
+    "country": "Iceland",
+    "tags": ["adventure", "nature", "cold"],
+    "average_cost": 2800,
+    "best_season": "summer",
+    "description": "Northern lights, glaciers, unique landscapes.",
+    "image_url": ""
+  },
+  {
+    "id": 3,
+    "name": "Bali",
+    "country": "Indonesia",
+    "tags": ["beach", "relax", "culture"],
+    "average_cost": 1800,
+    "best_season": "summer",
+    "description": "Tropical beaches, temples, great surf.",
+    "image_url": ""
+  },
+  {
+    "id": 4,
+    "name": "Cusco",
+    "country": "Peru",
+    "tags": ["adventure", "hiking", "culture"],
+    "average_cost": 2200,
+    "best_season": "dry",
+    "description": "Gateway to Machu Picchu, Andean culture and trails.",
+    "image_url": ""
+  },
+  {
+    "id": 5,
+    "name": "Kyoto",
+    "country": "Japan",
+    "tags": ["culture", "city", "relax"],
+    "average_cost": 2400,
+    "best_season": "spring",
+    "description": "Historic temples, gardens, traditional culture.",
+    "image_url": ""
+  },
+  {
+    "id": 6,
+    "name": "Queenstown",
+    "country": "New Zealand",
+    "tags": ["adventure", "nature", "hiking"],
+    "average_cost": 3000,
+    "best_season": "summer",
+    "description": "Adventure sports capital with dramatic scenery.",
+    "image_url": ""
+  },
+  {
+    "id": 7,
+    "name": "Santorini",
+    "country": "Greece",
+    "tags": ["beach", "relax", "romantic"],
+    "average_cost": 2100,
+    "best_season": "summer",
+    "description": "Beautiful sunsets, cliffs, and sea views.",
+    "image_url": ""
+  },
+  {
+    "id": 8,
+    "name": "Marrakesh",
+    "country": "Morocco",
+    "tags": ["culture", "city", "market"],
+    "average_cost": 1600,
+    "best_season": "spring",
+    "description": "Vibrant markets, architecture, and food.",
+    "image_url": ""
+  }
+]
